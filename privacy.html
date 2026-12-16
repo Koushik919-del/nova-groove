@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Privacy | Nova Groove</title>
+<link rel="canonical" href="https://nova-groove.vercel.app/privacy.html"><meta name="description" content="How Nova Groove handles the information artists share.">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef6fb;--bg2:#dfeef8;--surface:#fff;--line:#c4dcec;--text:#0a1530;--muted:#4b617d;--cyan:#0a8fc7;--blue:#3d5af1;--frame:#070d1e;
+--grad:linear-gradient(120deg,#38c8ff,#5b7bff);
+--display:"Unbounded","Arial Black",system-ui,sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070d1e;--bg2:#0b1530;--surface:#0f1b3b;--line:#1d3160;--text:#eef6ff;--muted:#93a9cc;--cyan:#38c8ff;--blue:#6f8bff}}
+:root[data-theme="dark"]{--bg:#070d1e;--bg2:#0b1530;--surface:#0f1b3b;--line:#1d3160;--text:#eef6ff;--muted:#93a9cc;--cyan:#38c8ff;--blue:#6f8bff}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:400 1.0625rem/1.65 var(--body);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:31;background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:800 1.1rem var(--display);text-decoration:none;display:flex;align-items:center;gap:11px}
+.logo svg{width:32px;height:32px}
+nav{display:flex;gap:26px;align-items:center;font-weight:500}
+nav a{text-decoration:none;color:var(--muted)}nav a:hover{color:var(--text)}
+.btn{display:inline-block;background:var(--grad);color:#04122e;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:999px;font-size:1rem;box-shadow:0 10px 30px -10px #38c8ff;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+nav .btn{padding:10px 20px}
+.btn.ghost{background:transparent;color:var(--text);box-shadow:none;border:1.5px solid var(--line)}
+@media(max-width:760px){nav .hide{display:none}}
+.hero{padding:70px 0 64px;background:radial-gradient(55% 60% at 82% 30%,color-mix(in srgb,var(--blue) 34%,transparent),transparent 70%),radial-gradient(45% 50% at 8% 90%,color-mix(in srgb,var(--cyan) 22%,transparent),transparent 70%)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,5.6vw,4.3rem);font-weight:800}
+.hero h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--muted);max-width:44ch;margin:24px 0 32px;font-size:1.2rem}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.lg{position:relative;width:min(460px,86%);justify-self:center}
+.lg::before{content:"";position:absolute;inset:6%;border-radius:50%;background:var(--grad);filter:blur(60px);opacity:.5;animation:pulse 5s ease-in-out infinite alternate}
+.lg img{position:relative;display:block;width:100%;height:auto;border-radius:50%;box-shadow:0 30px 70px -20px rgba(0,0,0,.6)}
+@keyframes pulse{to{opacity:.8;transform:scale(1.08)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:40px}.hero{padding-top:44px}}
+.ticker{border-block:1px solid var(--line);background:var(--bg2);overflow:hidden;white-space:nowrap}
+.ticker div{display:inline-flex;gap:48px;padding:16px 0;font:500 1.05rem var(--display);animation:slide 32s linear infinite}
+.ticker span::after{content:"\2726";margin-left:48px;color:var(--cyan)}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:84px 0}
+h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800;margin-bottom:14px}
+.lead{color:var(--muted);max-width:58ch;margin:0 0 44px;font-size:1.12rem}
+.swap{display:grid;grid-template-columns:1fr auto 1fr;gap:22px;align-items:center}
+.mini{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;color:#fff;border:1px solid var(--line)}
+.m1{background:linear-gradient(135deg,#0a1a52,#1c58c9 65%,#38c8ff)}
+.m2{background:linear-gradient(160deg,#050a1c,#12296f 60%,#2a8fe0)}
+.corner{position:absolute;top:8px;right:8px;display:flex;align-items:center;gap:6px;background:rgba(5,10,28,.75);padding:4px 10px 4px 5px;border-radius:999px;font:700 .6rem var(--display);backdrop-filter:blur(6px)}
+.corner svg{width:15px;height:15px}
+.mini .t{position:absolute;left:7%;bottom:14%;font:800 clamp(.9rem,1.8vw,1.3rem)/1.2 var(--display)}
+.mini .t small{display:block;font:500 .72rem var(--body);opacity:.8;margin-top:4px}
+.cap{margin-top:12px;font-size:.95rem;color:var(--muted)}.cap b{color:var(--text)}
+.arrows{font:800 1.8rem var(--display);color:var(--cyan);text-align:center}
+@media(max-width:820px){.swap{grid-template-columns:1fr}.arrows{transform:rotate(90deg)}}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:56px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:30px}
+.card h3{font-size:1.15rem;margin-bottom:14px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{padding-left:28px;position:relative;margin:11px 0}
+.card li::before{content:"";position:absolute;left:0;top:.5em;width:12px;height:12px;border-radius:50%;background:var(--grad)}
+/* spotlight */
+.spot{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.stage{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;background:linear-gradient(#030716,#0b1a45);border:1px solid var(--line);display:grid;place-items:end center;padding-bottom:9%}
+.stage::before{content:"";position:absolute;top:-8%;left:50%;width:78%;height:108%;transform:translateX(-50%);background:linear-gradient(rgba(125,215,255,.55),rgba(125,215,255,0) 90%);clip-path:polygon(40% 0,60% 0,100% 100%,0 100%);animation:beam 6s ease-in-out infinite alternate}
+@keyframes beam{to{opacity:.6}}
+.pod{position:relative;text-align:center;color:#fff}
+.pod .av{width:84px;height:84px;margin:0 auto 12px;border-radius:50%;border:2px dashed #7dd7ff;display:grid;place-items:center;font:800 1.6rem var(--display);color:#7dd7ff}
+.pod b{display:block;font:800 1.05rem var(--display)}.pod small{opacity:.75}
+.spot ul{margin:20px 0 28px;padding:0;list-style:none}
+.spot li{padding-left:28px;position:relative;margin:10px 0}
+.spot li::before{content:"\2726";position:absolute;left:0;color:var(--cyan)}
+@media(max-width:860px){.spot{grid-template-columns:1fr}}
+.rail{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.vc{text-decoration:none;display:block}
+.th{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;border:1px solid var(--line);transition:transform .2s}
+.vc:hover .th{transform:translateY(-4px)}
+.th.a{background:radial-gradient(circle at 30% 30%,#38c8ff,#1a3fb0 60%,#060d28)}
+.th.b{background:radial-gradient(circle at 70% 30%,#7b8cff,#1b2c86 55%,#050a24)}
+.th.c{background:radial-gradient(circle at 40% 70%,#2fe0d0,#0c4f9a 55%,#050a22)}
+.th.d{background:radial-gradient(circle at 60% 60%,#5aa8ff,#2a1f92 55%,#060a26)}
+.play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.18);backdrop-filter:blur(6px);display:grid;place-items:center;border:1px solid rgba(255,255,255,.4)}
+.play::after{content:"";border-left:16px solid #fff;border-block:10px solid transparent;margin-left:4px}
+.tag{position:absolute;left:10px;top:10px;background:rgba(5,10,28,.75);color:#fff;font:500 .7rem var(--display);padding:5px 10px;border-radius:999px}
+.vc strong{display:block;margin-top:12px;font-size:1.05rem}.vc small{color:var(--muted)}
+.appr{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.seal{width:min(280px,70%);margin:auto;filter:drop-shadow(0 20px 40px color-mix(in srgb,var(--cyan) 50%,transparent))}
+.check{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.check div{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+.check h3{font-size:.98rem;margin-bottom:6px}.check p{margin:0;color:var(--muted);font-size:.98rem}
+@media(max-width:860px){.appr{grid-template-columns:1fr}.check{grid-template-columns:1fr}}
+.ai{background:linear-gradient(135deg,var(--surface),var(--bg2));border:1px solid var(--line);border-radius:22px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.ai h3{font-size:1.05rem;margin:0 0 8px}.ai p{margin:0 0 18px;color:var(--muted)}
+@media(max-width:760px){.ai{grid-template-columns:1fr;padding:28px}}
+.apply{text-align:center;border-radius:26px;padding:76px 24px;color:#fff;background:radial-gradient(80% 140% at 50% 0%,#2a8fe0,#1a2f9a 55%,#050a22);overflow:hidden}
+.apply p{max-width:50ch;margin:16px auto 30px;opacity:.92;font-size:1.12rem}
+.apply .btn{background:#fff;color:#06122e;box-shadow:none}
+footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lg::before,.ticker div,.stage::before{animation:none}}
+
+.faq{max-width:820px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--cyan);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{margin:0 0 18px;color:var(--muted)}
+.how{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 28px;color:var(--muted)}.how b{color:var(--text)}
+.about{max-width:760px}.about p{color:var(--muted);font-size:1.12rem}
+form.app{max-width:680px;margin:0 auto;text-align:left;display:grid;gap:16px}
+.app label{display:grid;gap:6px;font-weight:700;font-size:.95rem}
+.app input,.app select,.app textarea{font:400 1rem var(--body);padding:13px 14px;border-radius:12px;border:1.5px solid rgba(255,255,255,.35);background:rgba(5,10,28,.55);color:#fff;width:100%}
+.app textarea{min-height:90px;resize:vertical}
+.app .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.app .row{grid-template-columns:1fr}}
+.app .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.app .chk input{width:auto;margin-top:5px}
+.app .btn{border:0;cursor:pointer;justify-self:start}
+.note{font-size:.92rem;opacity:.85;margin:0}
+.prose{max-width:760px;padding:56px 0 72px}.prose h1{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:8px}
+.prose h2{font-size:1.25rem;margin:34px 0 8px}.prose p,.prose li{color:var(--muted)}.prose .upd{font-size:.92rem}
+.prose a{color:var(--cyan)}
+.ap{padding:60px 0;display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:start}
+.av2{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 30%,#38c8ff,#1a3fb0 60%,#060d28);display:grid;place-items:center;font:800 3.4rem var(--display);color:#fff;border:3px solid var(--cyan)}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.badges span{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:700}
+.ap h1{font-size:clamp(2rem,4.5vw,3.2rem)}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.vid{aspect-ratio:16/9;border-radius:16px;border:1.5px dashed var(--line);display:grid;place-items:center;color:var(--muted);margin-top:30px;background:var(--surface)}
+@media(max-width:760px){.ap{grid-template-columns:1fr}.av2{max-width:200px}}
+footer a{margin-left:14px}
+</style></head><body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38c8ff"/><stop offset="1" stop-color="#5b7bff"/></linearGradient>
+<symbol id="vn" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#0a1330" stroke="url(#g)" stroke-width="1.6"/><circle cx="16" cy="16" r="10.5" fill="none" stroke="#38c8ff" stroke-opacity=".55" stroke-width=".8"/><circle cx="16" cy="16" r="5.2" fill="url(#g)"/><circle cx="16" cy="16" r="1.6" fill="#070d1e"/><path d="M8 9a11 11 0 0 1 8-3.4" fill="none" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/></symbol></defs></svg>
+<header><div class="wrap bar"><a class="logo" href="/"><svg><use href="#vn"/></svg>NOVA GROOVE</a><nav aria-label="Main"><a class="hide" href="/#deal">How it works</a><a class="hide" href="/#faq">FAQ</a><a class="btn" href="/#apply">Apply</a></nav></div></header>
+<main class="wrap"><div class="prose"><h1>Privacy</h1><p class="upd">Last updated December 2026.</p>
+<p>We collect as little as we can. Here is what happens to the information you share with Nova Groove.</p><h2>What we collect</h2><p>When you apply, we receive what you type into the application: your name, your artist or band name, your email address, links to your music and videos, and your answers about rights and AI use. If you email us, we also receive your message and email address.</p><h2>How we use it</h2><p>To review your application, contact you, and, if you are approved, feature you and your music. We do not sell your information or use it for advertising.</p><h2>Who sees it</h2><p>Our review team. If you are approved, the public sees what you choose to share on your artist page, such as your name, bio and links. Our website host and email provider process data to deliver the site and your messages.</p><h2>How long we keep it</h2><p>We keep applications while we review them and for as long as you are an active artist. You can ask us to delete your information at any time.</p><h2>Your choices</h2><p>Email <a href="mailto:novagroove.artists@gmail.com">novagroove.artists@gmail.com</a> to see, correct or delete what we hold about you, or to withdraw your application.</p><h2>Cookies</h2><p>This website does not use advertising or tracking cookies.</p><h2>Changes</h2><p>If this policy changes, we will post the new date here.</p></div></main>
+<footer><div class="wrap"><span>&copy; 2026 Nova Groove. Artists always own their music.</span><span><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/logo-kit.html">Logo kit</a><a href="mailto:novagroove.artists@gmail.com">Contact</a></span></div></footer></body></html>

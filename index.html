@@ -4,7 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Nova Groove</title>
-<meta name="claude:search" content="Website for Nova Groove, a free video home for independent singers and musicians. Artists add a small Nova Groove logo to their videos and get a lyric video on the Nova Groove channel, promotion, a Nova Approved badge and a shot at the monthly Nova Spotlight. Navy and cyan vinyl-record branding, glowing and video-first.">
+<meta name="description" content="Nova Groove is a free home for independent singers and musicians: lyric videos, promotion, a Nova Approved badge and a monthly Nova Spotlight.">
+<meta name="theme-color" content="#070d1e">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230a1330' stroke='%2338c8ff' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%2338c8ff' stroke-opacity='.5'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%2338c8ff'/%3E%3Ccircle cx='16' cy='16' r='1.6' fill='%23070d1e'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nova Groove">
+<meta property="og:description" content="Nova Groove is a free home for independent singers and musicians: lyric videos, promotion, a Nova Approved badge and a monthly Nova Spotlight.">
+<meta property="og:image" content="https://nova-groove.vercel.app/logo.png">
+<meta property="og:url" content="https://nova-groove.vercel.app/">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
@@ -109,6 +120,34 @@ h2{font-size:clamp(1.7rem,3.6vw,2.6rem);font-weight:800;margin-bottom:14px}
 footer{border-top:1px solid var(--line);padding:34px 0 48px;color:var(--muted);font-size:.92rem}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lg::before,.ticker div,.stage::before{animation:none}}
+
+.faq{max-width:820px}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:4px 22px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:700;padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::after{content:"+";color:var(--cyan);font-size:1.4rem;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{margin:0 0 18px;color:var(--muted)}
+.how{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 20px;margin:0 0 28px;color:var(--muted)}.how b{color:var(--text)}
+.about{max-width:760px}.about p{color:var(--muted);font-size:1.12rem}
+form.app{max-width:680px;margin:0 auto;text-align:left;display:grid;gap:16px}
+.app label{display:grid;gap:6px;font-weight:700;font-size:.95rem}
+.app input,.app select,.app textarea{font:400 1rem var(--body);padding:13px 14px;border-radius:12px;border:1.5px solid rgba(255,255,255,.35);background:rgba(5,10,28,.55);color:#fff;width:100%}
+.app textarea{min-height:90px;resize:vertical}
+.app .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:640px){.app .row{grid-template-columns:1fr}}
+.app .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400}.app .chk input{width:auto;margin-top:5px}
+.app .btn{border:0;cursor:pointer;justify-self:start}
+.note{font-size:.92rem;opacity:.85;margin:0}
+.prose{max-width:760px;padding:56px 0 72px}.prose h1{font-size:clamp(1.9rem,4vw,2.8rem);margin-bottom:8px}
+.prose h2{font-size:1.25rem;margin:34px 0 8px}.prose p,.prose li{color:var(--muted)}.prose .upd{font-size:.92rem}
+.prose a{color:var(--cyan)}
+.ap{padding:60px 0;display:grid;grid-template-columns:260px 1fr;gap:44px;align-items:start}
+.av2{aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 30% 30%,#38c8ff,#1a3fb0 60%,#060d28);display:grid;place-items:center;font:800 3.4rem var(--display);color:#fff;border:3px solid var(--cyan)}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.badges span{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:.88rem;font-weight:700}
+.ap h1{font-size:clamp(2rem,4.5vw,3.2rem)}.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+.vid{aspect-ratio:16/9;border-radius:16px;border:1.5px dashed var(--line);display:grid;place-items:center;color:var(--muted);margin-top:30px;background:var(--surface)}
+@media(max-width:760px){.ap{grid-template-columns:1fr}.av2{max-width:200px}}
+footer a{margin-left:14px}
 </style>
 </head>
 <body>
@@ -118,7 +157,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <header><div class="wrap bar">
 <a class="logo" href="#top"><svg><use href="#vn"/></svg>NOVA GROOVE</a>
-<nav aria-label="Main"><a class="hide" href="#deal">How it works</a><a class="hide" href="#spotlight">Nova Spotlight</a><a class="hide" href="#founding">Founding artists</a><a class="btn" href="#apply">Apply</a></nav>
+<nav aria-label="Main"><a class="hide" href="#deal">How it works</a><a class="hide" href="#spotlight">Nova Spotlight</a><a class="hide" href="#founding">Founding artists</a><a class="hide" href="#faq">FAQ</a><a class="btn" href="#apply">Apply</a></nav>
 </div></header>
 
 <main id="top">
@@ -150,7 +189,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="card"><h3>What you do</h3><ul>
 <li>Add the Nova Groove logo to a corner of your video.</li>
 <li>Credit Nova Groove and link our site in your description.</li>
-<li>Confirm you own or control the rights to the song.</li></ul></div>
+<li>Confirm you own or control the rights to the song.</li><li>Stay for the agreed term once you join, normally one year.</li></ul></div>
 <div class="card"><h3>What you get</h3><ul>
 <li>A lyric video on the Nova Groove YouTube channel.</li>
 <li>Promotion on all Nova Groove social media.</li>
@@ -164,10 +203,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <h2>Nova Spotlight.</h2>
 <p class="lead" style="margin-bottom:0">Every month, one approved artist steps into the light. They get the biggest stage we have.</p>
 <ul>
-<li>Featured on the Nova Groove homepage and pinned on our channel.</li>
-<li>A series of posts across all our social media.</li>
+<li>Showcased everywhere by Nova Groove for a full month: our homepage, pinned on our channel, and a series of posts across all our social media.</li>
+<li>Your photo as our profile picture and your art as our banner on every social account for one week.</li>
 <li>A Spotlight badge on their artist page.</li>
 <li>Open to every approved artist, free to enter. Nobody can pay to win.</li></ul>
+<p class="how"><b>How the winner is chosen:</b> a small review panel picks a shortlist of approved artists each month, fans vote on the shortlist, and the two are combined. Nobody can pay or promote their way in.</p>
 <a class="btn" href="#apply">Get approved to enter</a>
 </div>
 <div class="stage" role="img" aria-label="An empty spotlight stage waiting for the first Spotlight artist"><div class="pod"><div class="av">?</div><b>Your name here</b><small>Next Spotlight artist</small></div></div>
@@ -206,15 +246,60 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div>
 </div></section>
 
-<section id="apply" style="padding-top:0"><div class="wrap">
-<div class="apply">
-<h2>Join the founding class.</h2>
-<p>Send us your best video, a link to your music and a line about who you are. We reply to every application.</p>
-<a class="btn" href="mailto:hello@novamusic.example?subject=Founding%20Artist%20Application">Email your application</a>
+<section id="faq"><div class="wrap"><h2>Questions artists ask.</h2><p class="lead">Straight answers, before you apply.</p><div class="faq"><details><summary>Is it really free?</summary><p>Yes. There are no fees to apply, be approved, be featured or enter Nova Spotlight, and nothing you pay can change a decision.</p></details><details><summary>What do I have to do?</summary><p>Put a small Nova Groove logo in a corner of your official video, credit us and link our site in the description, and confirm you control the rights to the song.</p></details><details><summary>Do I keep my rights?</summary><p>Yes. You own your music. You give us permission to post a lyric version and promote you. Your music stays yours, and lyric videos we post while you’re a member may stay on our channel after you leave (see “Can I leave?”).</p></details><details><summary>How long does the logo stay on my video?</summary><p>For your agreed term with Nova Groove (normally one year), and for as long as you stay a member after that. Once you’ve left, you can take it off.</p></details><details><summary>Can I leave?</summary><p>Membership is normally a one-year commitment, and the length is open to discussion. After the agreed term you can leave any time by email. We’ll stop promoting you, but lyric videos we posted while you were a member may stay on our channel, credited to you and linking to your official channel. You still own the song, and we’ll remove a video if a rights, legal or safety issue requires it. Early exits are possible if either side breaks the agreement, a rights issue comes up, or Nova Groove stops operating.</p></details><details><summary>What counts as AI help?</summary><p>AI can be a disclosed helper for things like editing, translation or visual design. Songs, vocals and lyrics must be made by you. If AI helped, tell us how in your application.</p></details><details><summary>Does Nova Groove make money from my song?</summary><p>Possibly. The lyric video on the Nova Groove channel may earn ad money, and that money stays with Nova Groove. We never charge artists, money never affects who we approve or feature, and whatever your own channel earns is yours. The money terms are open to discussion, so tell us what you’d want when you apply.</p></details><details><summary>What if I want my lyric video changed or taken down?</summary><p>Email us at novagroove.artists@gmail.com. We’ll always listen and talk it through. If a rights, legal or safety issue is involved, we’ll remove the video. For anything else, tell us what’s going on and we’ll find a fair answer together.</p></details><details><summary>What if something goes wrong?</summary><p>Tell us first. Nova Groove isn’t here to fight with artists. Email us and we’ll listen and work it out together. If anyone says a song is on our channel without permission, we’ll take it down while we sort it out.</p></details><details><summary>I’m signed to a label or distributor. Can I join?</summary><p>Possibly. If someone else controls your video or song rights, we need their written okay. Independent artists are the simplest to approve.</p></details><details><summary>Who reviews my application, and how long does it take?</summary><p>A person reviews every application against the same checklist. We’re new, so replies may take a little while, but we answer every application.</p></details></div></div></section>
+<section id="about" style="background:var(--bg2)"><div class="wrap">
+<h2>Who’s behind Nova Groove.</h2>
+<p class="lead">Nova Groove is a small, independent project from the NOVA team, built to help real artists get seen. We’re new, and we’d rather say so than pretend otherwise. Every approval is made by a person, and the songs we feature are made by people too. We’d rather talk than fight, so if something ever goes wrong, tell us first.</p>
+<div class="card" style="margin-bottom:22px"><h3>Koushik Tummepalli</h3>
+<p style="margin:0;color:var(--muted)">Koushik is part of the NOVA team and the builder behind several of its apps, including MrBunnyAI, Nova Maps and Nova Translate. He brings the same hands-on, make-it-useful approach to Nova Groove.</p></div>
+<h3 style="font-size:1.1rem;margin:0 0 14px">More from NOVA</h3>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px">
+<div class="card"><h3>MrBunnyAI</h3><p style="color:var(--muted);margin:0 0 12px">A family-friendly AI assistant for homework help, story brainstorming, Wikipedia search and creative projects.</p><a href="https://mrbunnyai-koushiktummepalli.vercel.app/" target="_blank" rel="noopener" style="color:var(--cyan);font-weight:700">Open MrBunnyAI</a></div>
+<div class="card"><h3>Nova Maps</h3><p style="color:var(--muted);margin:0 0 12px">A maps app from NOVA.</p><a href="https://nova-mapskoushiktummepalli.vercel.app/" target="_blank" rel="noopener" style="color:var(--cyan);font-weight:700">Open Nova Maps</a></div>
+<div class="card"><h3>Nova Translate</h3><p style="color:var(--muted);margin:0 0 12px">A translation app from NOVA.</p><a href="https://nova-translate-koushiktummepalli.vercel.app/" target="_blank" rel="noopener" style="color:var(--cyan);font-weight:700">Open Nova Translate</a></div>
 </div>
+<p style="color:var(--muted);margin:26px 0 0">Questions? Write to us at <a href="mailto:novagroove.artists@gmail.com" style="color:var(--cyan)">novagroove.artists@gmail.com</a>.</p>
 </div></section>
+<section id="join"><div class="wrap">
+<h2>Want to help run Nova Groove?</h2>
+<p class="lead">Nova Groove is a volunteer-run project, and we’d love more people. If you care about independent music, we’d like to hear from you.</p>
+<div class="two" style="margin-top:0">
+<div class="card"><h3>Volunteer with us</h3><ul>
+<li>Review artist applications</li>
+<li>Make lyric videos and graphics</li>
+<li>Run social media and the YouTube channel</li>
+<li>Spot great independent artists</li></ul>
+<p style="color:var(--muted);margin:14px 0 0;font-size:.95rem">Volunteers must be 18 or older. If you’re on a visa, check that volunteering is allowed before you sign up.</p></div>
+<div class="card"><h3>Host Nova Groove</h3>
+<p style="color:var(--muted);margin:0 0 12px">Run a school music club, college radio show, music blog, podcast, venue or arts group? You could host Nova Groove as one of your programs. We’ll share everything we’ve built, including the website, logo kit and policies.</p></div>
+</div>
+<p style="margin:28px 0 0"><a class="btn" href="mailto:novagroove.artists@gmail.com?subject=Join%20Nova%20Groove&body=Hi%20Nova%20Groove%2C%0A%0AName%3A%0AI%27d%20like%20to%3A%20volunteer%20%2F%20host%20Nova%20Groove%0AWhat%20I%20can%20help%20with%3A%0AMy%20group%20or%20school%20%28if%20any%29%3A%0AI%20am%2018%20or%20older%3A%20yes">Email us to join</a></p>
+</div></section>
+<section id="apply" style="padding-top:0"><div class="wrap"><div class="apply">
+<h2>Join the founding class.</h2>
+<p>Tell us about you and your music. We reply to every application.</p>
+<form class="app" id="af">
+<div class="row"><label>Artist or band name<input name="artist" required></label><label>Your name<input name="name" required></label></div>
+<div class="row"><label>Email<input type="email" name="email" required></label><label>Genre<input name="genre" placeholder="Indie pop, country, hip-hop..."></label></div>
+<label>Link to your best video<input type="url" name="video" required placeholder="https://"></label>
+<label>Link to your music<input type="url" name="music" placeholder="Spotify, Bandcamp, YouTube..."></label>
+<label>Who controls the rights to your songs?<select name="rights" required><option value="">Choose one</option><option>I do (independent / self-released)</option><option>A distributor</option><option>A label</option><option>Not sure</option></select></label>
+<label>Did you use AI in making the song or video? If so, how?<textarea name="ai" placeholder="No, or describe how"></textarea></label>
+<label>Anything you’d like to discuss, such as how money is shared or the length of the commitment?<textarea name="discuss" placeholder="Optional"></textarea></label>
+<label class="chk"><input type="checkbox" name="terms" required>I agree to the <a href="/terms.html" target="_blank" rel="noopener" style="color:#fff">Terms</a> and <a href="/privacy.html" target="_blank" rel="noopener" style="color:#fff">Privacy Policy</a>.</label>
+<label class="chk"><input type="checkbox" name="adult" required>I am 18 years old or older.</label>
+<label class="chk"><input type="checkbox" name="year" required>I understand that joining is normally a one-year commitment.</label>
+<label class="chk"><input type="checkbox" name="human" required>I confirm the music and lyrics are made by me or my band.</label>
+<button class="btn" type="submit">Send application</button>
+<p class="note">This opens your email app with your answers filled in. Press send there to finish. Prefer to write it yourself? Email <a href="mailto:novagroove.artists@gmail.com" style="color:#fff">novagroove.artists@gmail.com</a>.</p>
+</form></div></div></section>
+<script>
+document.getElementById("af").addEventListener("submit",function(e){e.preventDefault();var f=new FormData(e.target),g=function(k){return f.get(k)||"";};
+var b=["Artist or band: "+g("artist"),"Name: "+g("name"),"Email: "+g("email"),"Genre: "+g("genre"),"Best video: "+g("video"),"Music: "+g("music"),"Rights: "+g("rights"),"AI use: "+g("ai"),"To discuss: "+g("discuss"),"Agreed to Terms and Privacy Policy: yes","Confirmed 18 or older: yes","Confirmed human-made: yes","Understands the standard one-year commitment: yes"].join("\n");
+location.href="mailto:novagroove.artists@gmail.com?subject="+encodeURIComponent("Founding Artist Application: "+g("artist"))+"&body="+encodeURIComponent(b);});
+</script>
 </main>
 
-<footer><div class="wrap"><span>&copy; 2026 Nova Groove. Artists always own their music.</span><span>Free for artists. Always.</span></div></footer>
+<footer><div class="wrap"><span>&copy; 2026 Nova Groove. Artists always own their music.</span><span>Free for artists. Always.<a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/logo-kit.html">Logo kit</a><a href="mailto:novagroove.artists@gmail.com">Contact</a></span></div></footer>
 </body>
 </html>
